@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.lonestargks.com/sitemap.xml
+
+# Disallow any admin or private directories if they exist
+Disallow: /admin/
+Disallow: /private/
+

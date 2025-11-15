@@ -1,0 +1,195 @@
+Site Map
+•	Home (this is not a separate item on the navigation pane…it’s just the landing page)
+•	About Us
+•	Services
+•	Industries
+•	Resources (will have the case studies from Backoffice expert)
+•	Contact
+Sample site: https://www.indinero.com/
+Home 
+Outstanding Back Office Services. Half the price.
+SOC 2 Certified Quality of Services. Accounting, Automation and other Back Office Services. 
+
+
+About Us
+Why LoneStar GKS
+Growing your revenues should not mean escalating Back Office costs. We can help bring you Back Office into the 21st century by Automating manual processes and workflows. And, our team based in India, can help lower your operating costs dramatically.  
+We guarantee:
+•	At least 25% productivity improvement
+•	At least 50% cost saving
+•	15-25% improvement in Turnaround Time
+•	SOC 2 Compliant Process Quality 
+
+Services
+Accounting
+Smart Accounting. Better Decisions.
+•	Accounts Payable: Invoice processing and coding, vendor management, W9 Form verification, vendor set up and audit to prevent duplication and fraud
+•	Receivables Management: Cash posting to customer accounts and reconciliation of receivables, delinquency tracking and reporting
+•	Reconciliations: Highly automated reconciliations on a daily, weekly and monthly basis to ensure discrepancies are identified and addressed early. Bank, credit card, vendor, customer and other GL account reconciliations. 
+•	Month End Financials: Month-End Journal Entry preparation, Automated reconciliations to identify and rectify errors, Inter Company accounting
+•	Audit: Employee expenses and P-Card audit, Vendor audits, Statutory Audit Support (schedule preparation and adjustment JEs), IRS Mock Audits
+•	Sales Tax: Calculation of Sales and Use Tax and preparation of monthly returns
+•	Payroll Calculations: Including Sales Commissions based on volumes of products and services sold
+Reporting
+Accurate, Real-time reporting that you can act on
+•	Financial Reporting: We are adept at preparing P&L and Balance Sheets including multi-location consolidations and groupings by business units. We can provide Actual vs. Budget analysis and prior period comparisons. 
+•	BI Dashboards: We can help transform your data into Power BI dashboards that your teams can access across the organization and have real-time information that they can act upon
+•	Bespoke Reporting: Is your data spread across disparate systems and difficult to integrate into meaningful reports? Are you unable to get the reports you want from your existing information systems? We can help. Combining our business nous and IT skills, we can design and create reports that you can rely and act upon. And, we can deliver the data in real time so that you don’t have to wait till month-end to get the information you need.
+•	Sales and Marketing Analysis: We can help you automate and track your Marketing spends, analyze Marketing Campaign Efficiency, Automate and score sales calls (using AI) to analyze how your sales team is performing. We can help you track the conversion of leads into sales and monitor your online presence using tools like Google Analytics
+
+Customer Experience Management
+•	Customer Call Audit: We use AI to monitor the quality of Customer Experience on recorded Customer Calls as well as identify Leads. We help monitor leads in CRM systems to ensure they are addressed effectively. We help identify the most effective Customer Service reps and best practices for improving leads into revenues
+•	Drone audit: Using drone footage we audit whether operational standards are being met at all locations so that customers get the uniformly outstanding experience you want them to every time and across all of your locations
+•	Mystery shopping: You want your sales team to respond quickly to every potential customer’s call or email. Through our Mystery Shopping services, we help you know how responsive your organization is to customer emails and calls. We can also help you benchmark and compare your performance against your competition
+•	Data management in CRM (Dynamics, Salesforce): Not every sales lead has equal potential and every lead is only hot for a short period. We can help you to optimize your Sales Funnel. We can help you score your leads to prioritize them so that your best sales people address the highest potential leads. Because leads are time-sensitive, we monitor them to ensure they are being worked upon in a timely fashion and escalate any delays.
+
+Workflow Automation
+•	Bring your Back Office into the 21st by automating manual (paper, email and people oriented) workflows. Highly automated Back Offices are significantly cheaper, faster and scalable. Your Back Office cost shouldn’t grow even as your business expands. 
+•	Automated Workflows: Any workflow that is based on emails, phone calls, Excel and physical documents is prone to errors, delays and duplications. There is no transparency to stakeholders and no tracking of the time taken to complete tasks. We have automated dozens of customer and employee facing workflows to eliminate major back-office bottlenecks 
+•	Automated Reconciliations: For high volume businesses, identifying accounting errors early is critical to closing books on time. Our automated reconciliation solutions work through the month and identify errors as soon as they happen and allow enough time to correct them before month-end 
+•	Automated Budget to Actual Trackers: We have built systems to create budgets (Capex or Marketing related) which automate the process of budget sanction. These solutions incorporate documentation (multiple quotes) as well as approval hierarchy. Our systems then track actual expenditures against specific budgets to ensure they are within limits. Management has access to real-time reporting on Budget Vs. Actual information
+•	Automated Data Access and Integration: If your organization requires data to go from one source to multiple destinations, you need to have automated data flows. We have significant experience in automating the processes for downloading data, validating it and uploading to data warehouses. 
+
+
+Desktop Research
+•	Marketing Research
+o	Market share analysis: Our team can gather information about your market share versus your competitors on a monthly and yearly basis. 
+o	Data gathering for Sales Support: Any sales effort requires on-going gathering of data from multiple sources and creating a marketing and sales database. We can help you with the desktop research effort to ensure you have a rich data set to work with
+o	Development of detailed Excel-based models capturing financials, demographics, and market data for acquisition properties. Execution of comprehensive due diligence on seller-provided documentation for acquisition targets. Analysis of financial and operational performance of acquisition properties to assess viability. Market research and benchmarking tailored to client requirements. Preparation and delivery of accurate monthly performance and status reports.
+•	M&A Support
+o	Market analysis: Our team has several years of experience in analyzing the qualitative aspects of an acquisition target. As part of our process, we can do a deep dive into the demographics of the target’s customer base, its market share, market pricing and thorough competitor analysis 
+o	Financial due diligence support: Analyzing (lakeshore)
+o	Modelling and Valuation: DCF and Comps/Multiples based valuation analysis
+
+
+Industries
+Deathcare
+We have been working with a Top-5 player in the Deathcare industry in 2007. We now have nearly 20 years of deep industry knowledge and over 75 professionals with industry-specific experience in the Funeral Homes & Cemetery space. We generate more than $2 million in annual EBITDA savings for our client. Our Customer Experience Services have helped our client garner over $12 million in annual sales.
+
+•	Expertise in HMIS, MAS 500 Sage, Catalyst, Archimedes, SRS Procession 9, Polaris, Workday Adaptive Planning, Office Connect, Smartsheet, Dynamics CRM and Power BI
+•	Accounting and Reporting
+	AP and AR Daily, weekly and monthly processes
+	Month end close: SAB 101 Revenue Recognition compliance, over 75 reconciliations and correction JEs
+	PII/PCI Compliances
+	Pre-Need Trust Compliance Audit:  Preparation and finalization of withdrawal packages for specific contract types, ensuring each package is complete, accurate and compliant with standards. We also run deposit remittances for the trust in HMIS, prepare a Letter of Authorization for each trust code using data fetched from SQL, and validate the data before it is submitted for withdrawals from the Trust.
+	Statutory Audit Support
+	Internal Audit of Employee expenses and Vendor audits to identify fraud and duplicate payments
+•	Operations
+	Contract Processing in HMIS
+	Commissions Calculations based on sales composition and volumes (Property sales, Services and Merchandise sales)
+	Bonus Calculations – Based on the quota set for the sales advisor and company policy, 
+•	Sales and Marketing Analysis:
+	Calculate and analyze Marketing Campaign Efficiency (radio, print, TV, seminar, online spends…which campaign gets the most leads, what percent of those leads convert to sales and how does the sales volume vary by channel.  
+	Monitor recorded incoming customer calls to track leads and sales conversion
+	Market Share calculations based on government data and obituaries
+•	Automation: We have developed over 15 customized applications to automate workflows resulting in over a million dollars of annual costs. 
+
+Manufactured Housing
+For nearly a decade we have worked with a leading Manufactured Housing Community (MHC) company with over 150 locations across the US. We have nearly 50 professionals with industry-specific experience. We generate more than $1 million in annual EBITDA savings for our client. 
+•	Expert level knowledge of Yardi, Elevate MH Manager, YardiOne, Manage America, Rent Manager, BackOffice and AvidXchange 
+•	Accounting and Reporting
+o	AP and AR daily, weekly and monthly processes
+o	Monthly Financials: Every month we perform the month end book close for nearly 150 locations including more than 200 reconciliations (automated), correction Journal Entries and Accrual JEs
+o	Monthly Financial Reporting
+o	Analyze Utilities (electricity, water and sewage) expenses to identify errors and duplications
+o	Analyze Security Deposits to ensure documents are compliant with State law and refunds are completed within timelines set by State law. 
+o	Dealer & Distribution Accounting
+o	Loan/Mortgage Accounting
+o	Analyse Inventory refurbishment cost and comparison to budgets. Ageing of inventory homes
+o	Audits including internal audit of employee expenses, vendor audits to identify fraud and duplicate payments, IRS Mock Audits, Remote Audit and supporting Statutory Audit by preparing Audit Schedules and back up documentation
+
+•	Operations
+o	Drone based location audits to ensure operational standards are being met at all locations
+o	Legal compliance: Audit documentations related to disputed claims to ensure they are complete and accurate
+o	
+•	Automation
+o	Dashboards in Power BI: We have built customized dashboards in Power BI to provide real time information. These include analyses of Delinquency, Rental Income, Expenses, Profitability, Occupancy (including Move Ins and Outs), Home Sales, and Inventory
+
+o	Automation of workflows: Our Prospective Resident App has automated the application process for prospective residents. All applications, along with supporting documents are managed digitally.
+•	
+•	Sales and Marketing Analysis
+o	Mystery Shopping: We track how responsive each location is to calls and emails from potential customers. We also benchmark the response rates against competitors. 
+o	Lead processing in CRM
+o	Google Analytics: We create and analyze data for websites including page visits, time spent, entry pages, and bounce rates to identify key trends and the impact of marketing campaigns
+o	Marketing Effectiveness: We analyze data from multiple sources to evaluate the effectiveness of digital marketing campaigns. This includes marketing expenses to promote buying or renting of mobile homes through listings on websites. We track relevant website visits to pages for buying or renting, the number of days a home has been in the market for sale, number of applications received, and listing prices of the home
+•	
+•	M&A Support Preparation of Excel models showing financials, demographics, and market data for the acquisition property, due diligence on financial and operational data provided by the seller and performing market research on the target’s geographic market
+
+Testimonials
+From 45 Days to 10 days to close financials
+A couple of years back, our monthly financial close would take anywhere from 30 to 45 days. There was very little planning and most of the work was done after month end. Much of the month end work was done manually.
+The month end bank reconciliations were extremely time-consuming due to the high volume of transactions and the difficulty aggregating these transactions to the bank activity. Reconciling items lingered for months. We reviewed off-the-shelf bank reconciliation applications to fix the problem; however, none could meet our needs. Since BackOffice Expert was already preparing our bank reconciliations, we whether they could automate our bank reconciliation process. Their Bank Reconciliation App has effectively solved one of our most difficult problems. They have also automated several other processes and reconciliations for us. Their solutions have been instrumental in reducing our manual work and provided enhanced internal controls and reporting. We are now closing financials in 10 days. I have recommended them to other departments within our firm and to colleagues in other firms.
+- Brian Davis, Chief Accounting & Administration 
+Northstar Memorial Group
+
+From a Manual process for our Capex to a streamlined and automated solution
+Our Capex process had become a huge burden. The process ran on phone calls and emails and as transaction volumes picked up, it was becoming a nightmare keeping track of every request. BackOffice Expert created a workflow based solution for us to track everything online. All of the paperwork, email and phone calls were replaced by a transparent system which has killed a lot of unproductive time and effort. Also the system has enhanced our control over Capex spending whereas in the past our control had been much weaker.
+- Scott Cielencki, Senior Business Analyst 
+Northstar Memorial Group
+
+Over $1mn in annual savings from our partnership with BackOffice Expert
+We’ve been working with BackOffice Expert for nearly 8 years. Their team is helping us in many key areas of business such as customer service, collections, HR and accounting. Over the years they have helped us solve key problems in our back office by helping us design better processes and automating them. We save well over a million dollars a year in operating expenses thanks to them.
+- Mark Shinder, Chief Financial Officer & Executive Vice President 
+Northstar Memorial Group
+
+Handled a 60% increase in Contracts Processed per month in 3 months with less than 1% error rates
+Our business was growing very rapidly – both organically and through acquisitions. We desperately needed additional resources to process new customer contracts. BackOffice Expert rapidly built an offshore team to processes contracts and automate data entry. In a 3 month period, the number of contracts processed by them jumped 60% but they were able to manage this with an error rate of less than 1%. In the last year, their processing volume has more than doubled and they now process nearly 35% of all contracts. Error rates remained below 1%. As a result, our frontline sales and admin teams have been able to focus on customers instead of data entry.
+- Brian Davis, Chief Accounting & Administration 
+Northstar Memorial Group
+
+
+
+Resources
+Building a solution to Automate Capex process
+Case Study A: Building a solution to Automate Capex process
+Custom Capex App drove an 80 percent productivity improvement 
+Challenge
+Our client was experiencing a surge in Capex requests at its various locations. As it struggled to ensure that corporate policies were being followed, it was deluged with emails and phone calls and inordinate delays in getting approvals. Also, there was no way of determining whether actual spend was greater than what was approved. The client had hired another vendor whose solution had failed after several months of development and they were looking for a quick solution from us.
+Solution
+Our team identified several process improvements to improve transaction velocity and transparency. Most importantly, we replaced the existing email and phone-based Capex approval process with an internet based, workflow management solution. The solution forced users to complete all paperwork before submitting it for approval. All approvals were directed to the authorized person based on a complex set of rules – eliminating needless follow up with the wrong persons.
+Using an agile approach, we rapidly implemented a prototype within 10 days and a working system within 6 weeks. The solution was able to scale up to over 120 locations and over 100 transactions per month within 10 weeks. Integration with accounting software ensured that management was able to track actual spend, compare it to budgets in real time and have much stronger control over the entire Capex process than in the past.
+Impact
+Our solution combined process changes with Automation to maximize value. We helped the client build and pilot the new system with approximately 140 staff across more than 120 sites. The solution strengthened corporate control over Capex spend, increased productivity by over 80 percent while drastically reducing email and phone communication. Our agile approach towards building the software mitigated the risk and cost of our solution.
+
+
+Accelerating Monthly Financial Close
+Case study B: Reduced time taken for monthly financial close by more than 20 days
+Automating major reconciliations accelerated the monthly financial close by more than 50 percent
+Challenge 
+A rapidly growing, mid-market company was experiencing inordinate delays in closing monthly financials. Quite often, close would happen more than 30 days after the calendar month end. While the entire process was loosely managed, one important weakness was that reconciliations were done manually and would only start after the month had ended. This delayed discovery of incomplete or inaccurate financial accounting, investigation and correction. As a result of delays, management and investor reporting was always late and error prone. The CFO and Controller’s reputations were at stake.
+Solution
+In the first phase, we took over responsibility for several important and time-consuming reconciliations. We changed the process so that reconciliations started during a calendar month instead of waiting for the month to end. This accelerated the discovery of accounting issues which were previously discovered only after month end. It also gave the team enough time to investigate the root causes of errors and fix these. We then rapidly automated the reconciliation process to replace Excel and human effort. Our automated solution took only 3 weeks to prototype and 3 months to scale up. The solution was capable of reconciling over 1 million transactions per month (over 96% of total transactions) automatically, within minutes.
+Impact
+The automated solution reduced the time and effort required for reconciliations by over 90%. It was also instrumental in reducing the time taken for monthly close by over 50% (20 days).
+
+Timely Management Reporting
+Case study C: providing Management timely management Report to run their business
+Integrating data from multiple systems and automating management reporting to provide Management the real time data that they needed to run their business. Overall productivity of the process improved over 55 percent. “At Risk” receivables declined by around 10% due to timely data and better management
+Challenge
+A rapidly growing, mid-market company was unable to get all of the management information it required. While some of the reports it was seeking were monthly reports the others were daily reports based on real time data. The client’s legacy system’s reporting capability was unable to meet these requirements. In addition, the company was using different systems for various functions and there was no data warehousing solution in place to integrate the data. As a result, all reporting was prepared manually in Excel resulting in delays and errors.
+Solution
+First, we took time to understand the exact nature of management’s information requirements and defined the reports it was looking for. We then created the database infrastructure to gather data from the company’s various systems in real time. We also built the algorithms to create each of the reports requested by management. Using Microsoft’s SQL Server Reporting Service, we automated the production of over 75 critical management reports. We also built custom dashboards to help management monitor critical business variables in real time.
+Impact
+•	Management finally had access to the reports it was seeking
+•	Identified and eliminated sales which weren’t complaint with sales policy. Previously, such non-compliant sales were nearly 10% of total sales and were not being reported.
+•	The business was able to identify risky receivables early and take action on them sooner. “At risk” receivables declined from around 11% to 4% in a year.
+
+
+Sales Calls Audit
+Case study D: Monitoring sales calls to enhance customer experience and lead management
+Monitoring and evaluating recorded sales calls results in dramatic improvement in customer experience. Within 6 months “great” calls jumped from 24 to 84 percent of all calls. The percentage of “poor” calls dropped from 44% to 4% conversion of leads into sales jumped from 11% to 16%.
+Challenge
+A rapidly growing multi-location consumer business, highly dependent on phone-based sales skills of its 500 odd frontline sales force, was unsure how well its sales force was performing. There was no data to track whether these leads were being closed into sales events efficiently.
+Solution
+Together with the client, we jointly developed a scoring sheet to track adherence to the company’s standard pitch as well as the quality of consumer experience through the sales process. Daily feedback about call quality was provided to sales leadership so that remedial training could happen quickly. All “hot” leads were also reported.
+
+We integrated technology into the process to make it very efficient.
+•	Robotic software was used to download calls and enter leads into the CRM system
+•	AI/ML used to score calls
+•	A web-based platform was developed to track the calls and call scores
+•	Dashboards empowered Sales leadership to monitor call quality, lead generation and sales
+•	Drill-down reporting was available to sales leadership to track individual sales personnel that were exceptional and those that required training
+Impact
+Within 6 months, the percentage of calls scoring high enough to be termed “great” went from just 24% of all calls to 84% underpinned by real time feedback, great coaching and training. Thorough tracking of “hot” sales leads led to quicker follow up calls and the conversion of leads into sales events jumped 24% within 7 months.
+
+
