@@ -1,6 +1,6 @@
 # LoneStar GKS Website
 
-A professional website for LoneStar GKS, a back-office outsourcing firm specializing in accounting, financial reporting, and process automation for small and mid-sized companies in the US.
+A professional website for LoneStar GKS
 
 ## Design Features
 
