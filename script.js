@@ -69,38 +69,34 @@ window.addEventListener('scroll', () => {
 
 // Accordion functionality
 document.addEventListener('DOMContentLoaded', () => {
-    // Regular accordion items (Services, Industries)
-    const accordionHeaders = document.querySelectorAll('.accordion-header');
-    
-    accordionHeaders.forEach(header => {
-        header.addEventListener('click', () => {
-            const accordionItem = header.parentElement;
-            const isActive = accordionItem.classList.contains('active');
+    // Use event delegation for accordion headers to ensure only the clicked one is affected
+    document.body.addEventListener('click', (e) => {
+        // Check if the click is on an accordion header or its children (h3, icon)
+        const accordionHeader = e.target.closest('.accordion-header');
+        if (accordionHeader) {
+            e.stopPropagation();
             
-            // Toggle the clicked item
-            if (isActive) {
-                accordionItem.classList.remove('active');
-            } else {
-                accordionItem.classList.add('active');
-            }
-        });
-    });
-    
-    // Testimonial accordion items (About page)
-    const testimonialAccordionHeaders = document.querySelectorAll('.testimonial-accordion-header');
-    
-    testimonialAccordionHeaders.forEach(header => {
-        header.addEventListener('click', () => {
-            const accordionItem = header.parentElement;
-            const isActive = accordionItem.classList.contains('active');
+            // Get the specific accordion item that contains this header
+            const accordionItem = accordionHeader.closest('.accordion-item');
+            if (!accordionItem) return;
             
-            // Toggle the clicked item
-            if (isActive) {
-                accordionItem.classList.remove('active');
-            } else {
-                accordionItem.classList.add('active');
-            }
-        });
+            // Toggle only this specific accordion item - don't affect others
+            accordionItem.classList.toggle('active');
+            return;
+        }
+        
+        // Check if the click is on a testimonial accordion header
+        const testimonialHeader = e.target.closest('.testimonial-accordion-header');
+        if (testimonialHeader) {
+            e.stopPropagation();
+            
+            // Get the specific accordion item that contains this header
+            const accordionItem = testimonialHeader.closest('.testimonial-accordion-item');
+            if (!accordionItem) return;
+            
+            // Toggle only this specific accordion item
+            accordionItem.classList.toggle('active');
+        }
     });
 });
 
