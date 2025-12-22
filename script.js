@@ -100,3 +100,132 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+
+// Testimonial Carousel Logic
+document.addEventListener('DOMContentLoaded', () => {
+    const track = document.querySelector('.carousel-track');
+    if (!track) return;
+
+    const originalCards = Array.from(track.children);
+    const originalCount = originalCards.length;
+    const dotsContainer = document.querySelector('.carousel-dots');
+    
+    // Configuration
+    const autoPlayDelay = 4000;
+    const transitionDuration = 500;
+    
+    // State
+    let currentIndex = 0;
+    let isTransitioning = false;
+    let carouselInterval;
+    let cardWidth = 0;
+    
+    // Create dots
+    originalCards.forEach((_, index) => {
+        const dot = document.createElement('div');
+        dot.classList.add('dot');
+        if (index === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => goToSlide(index));
+        dotsContainer.appendChild(dot);
+    });
+    
+    const dots = Array.from(dotsContainer.children);
+
+    // Clone items for infinite loop (clone first 3 items)
+    // We clone 3 because that's the max visible items
+    const clonesToAppend = 3;
+    for (let i = 0; i < clonesToAppend; i++) {
+        const clone = originalCards[i % originalCount].cloneNode(true);
+        clone.classList.add('clone');
+        clone.setAttribute('aria-hidden', 'true');
+        track.appendChild(clone);
+    }
+    
+    const allCards = Array.from(track.children);
+    
+    function updateMetrics() {
+        const cardStyle = window.getComputedStyle(allCards[0]);
+        const marginRight = parseFloat(cardStyle.marginRight) || 0;
+        cardWidth = allCards[0].offsetWidth + marginRight;
+        
+        // Ensure track is positioned correctly after resize
+        track.style.transition = 'none';
+        track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+        // Restore transition after a small tick
+        requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+                track.style.transition = `transform ${transitionDuration}ms ease-in-out`;
+            });
+        });
+    }
+    
+    function updateDots() {
+        // Normalize index for dots (handle clones)
+        const dotIndex = currentIndex % originalCount;
+        dots.forEach((dot, index) => {
+            dot.classList.toggle('active', index === dotIndex);
+        });
+    }
+    
+    function goToSlide(index) {
+        if (isTransitioning) return;
+        
+        currentIndex = index;
+        track.style.transition = `transform ${transitionDuration}ms ease-in-out`;
+        track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+        updateDots();
+        resetInterval();
+    }
+    
+    function nextSlide() {
+        if (isTransitioning) return;
+        isTransitioning = true;
+        
+        currentIndex++;
+        track.style.transition = `transform ${transitionDuration}ms ease-in-out`;
+        track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+        updateDots();
+        
+        // Check if we need to loop back
+        if (currentIndex >= originalCount) {
+            setTimeout(() => {
+                track.style.transition = 'none';
+                currentIndex = currentIndex % originalCount;
+                track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+                isTransitioning = false;
+                
+                // Restore transition
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        track.style.transition = `transform ${transitionDuration}ms ease-in-out`;
+                    });
+                });
+            }, transitionDuration);
+        } else {
+            setTimeout(() => {
+                isTransitioning = false;
+            }, transitionDuration);
+        }
+    }
+    
+    function startInterval() {
+        if (carouselInterval) clearInterval(carouselInterval);
+        carouselInterval = setInterval(nextSlide, autoPlayDelay);
+    }
+    
+    function resetInterval() {
+        startInterval();
+    }
+    
+    // Event Listeners
+    window.addEventListener('resize', () => {
+        updateMetrics();
+    });
+    
+    track.addEventListener('mouseenter', () => clearInterval(carouselInterval));
+    track.addEventListener('mouseleave', startInterval);
+    
+    // Initialize
+    updateMetrics();
+    startInterval();
+});

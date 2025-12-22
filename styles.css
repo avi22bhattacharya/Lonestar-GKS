@@ -252,8 +252,27 @@ section {
 }
 
 .benefit-icon {
-    font-size: 3rem;
     margin-bottom: 1rem;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.benefit-icon svg {
+    width: 48px;
+    height: 48px;
+    stroke: var(--navy-blue);
+    stroke-width: 2;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform 0.3s ease;
+}
+
+.benefit-card:hover .benefit-icon svg {
+    transform: scale(1.1);
+    stroke: var(--teal);
 }
 
 .benefit-card h3 {
@@ -328,7 +347,9 @@ section {
 }
 
 .service-card .service-link {
-    margin: 0 1.5rem 1.5rem 1.5rem;
+    margin: auto 1.5rem 1.5rem 1.5rem;
+    display: inline-block;
+    /* Ensure it respects margin-top auto in flexbox properly if needed, though a tag is inline by default, flex item behaves as blockified */
 }
 
 .service-link {
@@ -408,15 +429,25 @@ section {
     margin: 0 1.5rem 1.5rem 1.5rem;
 }
 
-/* Testimonials */
+/* Testimonials Carousel */
 .testimonials {
     background-color: var(--white);
+    padding: 5rem 0;
+    overflow: hidden;
+    /* Hide overflow for carousel */
 }
 
-.testimonials-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
+.carousel-container {
+    position: relative;
+    width: 100%;
+    margin-top: 2rem;
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
 }
 
 .testimonial-card {
@@ -424,7 +455,29 @@ section {
     padding: 2.5rem;
     border-radius: 10px;
     border-top: 4px solid var(--teal);
-    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    /* Fixed height for consistency */
+    flex: 0 0 calc(33.333% - 2rem);
+    /* 3 items visible */
+    margin-right: 2rem;
+    /* Gap between items */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Mobile responsive - 1 item visible */
+@media (max-width: 992px) {
+    .testimonial-card {
+        flex: 0 0 calc(50% - 2rem);
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonial-card {
+        flex: 0 0 100%;
+        margin-right: 0;
+    }
 }
 
 .testimonial-logo {
@@ -433,22 +486,103 @@ section {
     justify-content: center;
 }
 
-.client-logo {
-    width: 80px;
-    height: 80px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, var(--navy-blue) 0%, #2c5282 100%);
-    color: var(--white);
+.testimonial-logo img {
+    height: 60px;
+    object-fit: contain;
+}
+
+.testimonial-card h3 {
+    color: var(--navy-blue);
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    font-weight: 600;
+    text-align: center;
+    min-height: 3.75rem;
+    /* Ensure alignment for up to 3 lines */
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.5rem;
-    font-weight: 600;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-.testimonial-content {
+.testimonial-card .author-info {
     margin-bottom: 1.5rem;
+    text-align: center;
+    color: var(--dark-gray);
+    margin-top: auto;
+    /* Push to bottom */
+}
+
+.testimonial-card .author-info strong {
+    display: block;
+    color: var(--teal);
+    margin-bottom: 0.25rem;
+}
+
+.testimonial-read-more {
+    margin-top: auto;
+    align-self: center;
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    background-color: transparent;
+    border: 2px solid var(--teal);
+    color: var(--teal);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.testimonial-read-more:hover {
+    background-color: var(--teal);
+    color: var(--white);
+}
+
+/* Dots Navigation */
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    gap: 0.5rem;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: var(--light-gray-2, #ccc);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dot.active {
+    background-color: var(--teal);
+}
+
+/* Custom Scrollbar for Testimonials and Accordions to make scrolling apparent */
+.testimonial-content::-webkit-scrollbar,
+.testimonial-accordion-item.active .testimonial-accordion-content::-webkit-scrollbar,
+.accordion-item.active .accordion-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.testimonial-content::-webkit-scrollbar-track,
+.testimonial-accordion-item.active .testimonial-accordion-content::-webkit-scrollbar-track,
+.accordion-item.active .accordion-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.testimonial-content::-webkit-scrollbar-thumb,
+.testimonial-accordion-item.active .testimonial-accordion-content::-webkit-scrollbar-thumb,
+.accordion-item.active .accordion-content::-webkit-scrollbar-thumb {
+    background: #cbd5e0;
+    border-radius: 3px;
+}
+
+.testimonial-content::-webkit-scrollbar-thumb:hover,
+.testimonial-accordion-item.active .testimonial-accordion-content::-webkit-scrollbar-thumb:hover,
+.accordion-item.active .accordion-content::-webkit-scrollbar-thumb:hover {
+    background: #a0aec0;
 }
 
 .testimonial-content p {
@@ -479,6 +613,7 @@ section {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 1.5rem;
+    align-items: flex-start;
 }
 
 .testimonial-accordion-item {
@@ -490,6 +625,7 @@ section {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     display: flex;
     flex-direction: column;
+    height: 260px;
 }
 
 .testimonial-accordion-item:hover {
@@ -524,9 +660,13 @@ section {
 }
 
 .testimonial-author-preview {
-    display: flex;
+    display: none;
     flex-direction: column;
     gap: 0.25rem;
+}
+
+.testimonial-accordion-item.active .testimonial-author-preview {
+    display: flex;
 }
 
 .testimonial-author-preview strong {
@@ -818,6 +958,7 @@ section {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     display: flex;
     flex-direction: column;
+    height: 90px;
 }
 
 .accordion-item:hover {
@@ -913,7 +1054,7 @@ section {
     margin-bottom: 1.5rem;
 }
 
-.industry-detail > p {
+.industry-detail>p {
     font-size: 1.1rem;
     color: var(--dark-gray);
     margin-bottom: 2rem;
@@ -1124,3 +1265,215 @@ section {
     }
 }
 
+
+/* Dropdown Menu Styles */
+.nav-menu li {
+    position: relative;
+    padding: 10px 0;
+}
+
+/* Remove padding from the link itself so the li padding works better for hover target */
+.nav-menu>li>a {
+    padding: 0;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--white);
+    min-width: 260px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    z-index: 1001;
+    border-radius: 8px;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.5rem 0;
+    margin-top: 0;
+    border-top: 3px solid var(--teal);
+    animation: fadeIn 0.3s ease;
+}
+
+/* Triangle indicator for dropdown */
+.dropdown-content::before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid var(--teal);
+}
+
+.dropdown-content li {
+    width: 100%;
+    padding: 0;
+}
+
+.dropdown-content a {
+    color: var(--dark-gray);
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    display: block;
+    font-size: 0.95rem;
+    white-space: normal;
+    transition: all 0.2s ease;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.dropdown-content li:last-child a {
+    border-bottom: none;
+}
+
+.dropdown-content a:hover {
+    background-color: var(--light-gray);
+    color: var(--teal);
+    padding-left: 1.75rem;
+}
+
+/* Remove the main nav underline effect for dropdown items */
+.dropdown-content a::after {
+    display: none;
+}
+
+/* Show dropdown on hover */
+.nav-menu li:hover .dropdown-content {
+    display: block;
+}
+
+/* Dropdown arrow indicator for parent item */
+.nav-menu .dropdown-trigger::after {
+    content: '▾';
+    font-size: 0.8em;
+    margin-left: 4px;
+    position: static;
+    width: auto;
+    height: auto;
+    background-color: transparent;
+    display: inline-block;
+}
+
+.nav-menu .dropdown-trigger:hover::after {
+    width: auto;
+}
+
+/* Adjust underline animation to not affect the arrow */
+.nav-menu .dropdown-trigger {
+    display: inline-flex;
+    align-items: center;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+/* Mobile Dropdown styles */
+@media (max-width: 768px) {
+    .nav-menu li {
+        padding: 0;
+        width: 100%;
+    }
+
+    .dropdown-content {
+        position: static;
+        box-shadow: none;
+        transform: none;
+        display: none;
+        background-color: #f8fafc;
+        width: 100%;
+        padding: 0;
+        border-top: none;
+        animation: none;
+        text-align: center;
+    }
+
+    .dropdown-content::before {
+        display: none;
+    }
+
+    .dropdown-content a {
+        padding: 1rem;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .nav-menu li:hover .dropdown-content {
+        display: block;
+    }
+
+    .nav-menu .dropdown-trigger {
+        width: 100%;
+        justify-content: center;
+        padding: 1rem 0;
+    }
+}
+
+/* Footer Social Links */
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background-color: var(--teal);
+    transform: translateY(-3px);
+}
+
+.social-links svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--white);
+}
+
+/* Enforce consistent expanded size for testimonials */
+.testimonial-accordion-item.active {
+    height: 520px;
+}
+
+.testimonial-accordion-item.active .testimonial-accordion-content {
+    overflow-y: auto;
+    height: 100%;
+}
+
+.testimonial-company-logo {
+    height: 40px;
+    width: auto;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Enforce consistent expanded size for standard accordions */
+.accordion-item.active {
+    height: 500px;
+}
+
+.accordion-item.active .accordion-content {
+    overflow-y: auto;
+    height: 100%;
+}
+
+/* Center accordion header text when collapsed */
+.accordion-item:not(.active) .accordion-header {
+    height: 100%;
+}
